@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A friendly spelling adventure for early readers. Find letters in order to complete each word."
+    />
+    <meta name="theme-color" content="#102638" />
+    <title>Kid ABC Rogue</title>
+    <script type="module" crossorigin src="./assets/index-BeuqhpVG.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CyzpWEVT.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">A spelling adventure</p>
+          <h1>Kid ABC Rogue</h1>
+        </div>
+        <button class="sound-button" id="sound-button" type="button" aria-pressed="false">
+          <span aria-hidden="true">♪</span>
+          <span id="sound-label">Sound on</span>
+        </button>
+      </header>
+
+      <section class="game-card" aria-labelledby="game-instructions">
+        <div class="game-frame">
+          <canvas
+            id="game-canvas"
+            width="800"
+            height="640"
+            role="img"
+            aria-label="Spelling game board"
+          ></canvas>
+          <div class="loading-screen" id="loading-screen">
+            <span class="loading-star" aria-hidden="true">✦</span>
+            <p>Preparing your adventure…</p>
+          </div>
+        </div>
+
+        <div class="game-footer">
+          <div class="instructions" id="game-instructions">
+            <p class="instruction-title">Find the glowing letter</p>
+            <p>Use the arrow keys or the buttons to move.</p>
+            <p class="status-message" id="status-message" aria-live="polite"></p>
+          </div>
+
+          <div class="d-pad" aria-label="Movement controls">
+            <button type="button" data-direction="up" aria-label="Move up">▲</button>
+            <button type="button" data-direction="left" aria-label="Move left">◀</button>
+            <span class="d-pad-center" aria-hidden="true">✦</span>
+            <button type="button" data-direction="right" aria-label="Move right">▶</button>
+            <button type="button" data-direction="down" aria-label="Move down">▼</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <noscript>This game needs JavaScript enabled to run.</noscript>
+  </body>
+</html>
