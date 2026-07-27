@@ -1,9 +1,11 @@
-const CACHE_NAME = 'kid-abc-rogue-v5';
+const CACHE_NAME = 'kid-abc-rogue-v8';
 const APP_SHELL = [
   './',
   './manifest.webmanifest',
   './assets/spritesheet.png',
+  './assets/letter-tiles.png',
   './assets/PressStart2P-Regular.ttf',
+  './images/kid-abc-rogue-header.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',
